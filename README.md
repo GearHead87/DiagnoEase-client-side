@@ -1,43 +1,44 @@
 # DiagnoEase
 
-**Admin Username:** `hosanulislam87@gmail.com`  
-**Admin Password:** `123456Hh`  
-**Live Site URL:** [Live Site](https://diagnoease-1e7b9.web.app/)
+DiagnoEase is a diagnostic-center management application built with Next.js,
+TypeScript, Firebase Authentication, React Query, Stripe, and Tailwind CSS.
 
 ## Features
 
-1. **User Registration & Login**:
-   - Secure user registration and login system with email verification.
-   - Password reset functionality.
+- User registration, login, password reset, and Google authentication
+- User profiles with blood group, district, and upazila information
+- Diagnostic test browsing, booking, payment, and result access
+- Appointment management and PDF report generation
+- Admin tools for tests, reservations, users, banners, and statistics
+- Responsive layouts for public pages and role-protected dashboards
 
-2. **User Profile Management**:
-   - Users can update their personal information, including profile picture.
-   - Option to change password from profile settings.
+## Getting started
 
-3. **Blood Group Information**:
-   - Users can select and update their blood group.
-   - Display of blood group information on user profiles.
+1. Install dependencies:
 
-4. **Location Selection**:
-   - Users can select their district and upazila.
-   - Dynamic location selection based on district.
+   ```bash
+   npm install
+   ```
 
-5. **Contact Form**:
-   - Users can get in touch through a contact form.
-   - Integrated with Google Maps to show location.
+2. Copy `.env.example` to `.env.local` and provide the required Firebase,
+   API, ImgBB, and Stripe values.
 
-6. **Responsive Design**:
-   - Fully responsive layout compatible with all devices.
-   - Utilizes Tailwind CSS for modern design and styling.
+3. Start the development server:
 
-7. **Admin Dashboard**:
-   - Admin can manage users, view registered users, and update their information.
-   - Secure admin login with dedicated admin functionalities.
+   ```bash
+   npm run dev
+   ```
 
-8. **Image Upload**:
-   - Users can upload their profile images.
-   - Images are stored and managed securely.
+4. Open [http://localhost:3000](http://localhost:3000).
 
-9. **Loading Spinner**:
-   - Custom loading spinner during data fetch and form submission.
-   - Enhances user experience during wait times.
+## Available commands
+
+```bash
+npm run dev
+npm run typecheck
+npm run lint
+npm run build
+```
+
+The production build uses Next.js static export and writes to `out/`, which is
+configured as the Firebase Hosting public directory.
